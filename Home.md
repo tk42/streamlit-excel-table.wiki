@@ -6,13 +6,13 @@ Make sure that ```_RELEASE = True``` in ```__init__.py```.
 
 See following procedures. For more details in [Publish a Component](https://docs.streamlit.io/library/components/publish)
 
+ - check or update the version of ```setup.py``` and ```st_excel_table/frontend/package.json```
+
  - build frontend
 ```
 cd st_excel_table/frontend/
 yarn build
 ```
-
- - check the version of ```setup.py``` and ```st_excel_table/frontend/package.json```
 
  - Run this from your component's top-level directory; that is, the directory that contains `setup.py`
 ```
