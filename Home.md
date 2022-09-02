@@ -16,7 +16,7 @@ yarn build
 
  - Run this from your component's top-level directory; that is, the directory that contains `setup.py`
 ```
-python setup.py sdist bdist_wheel
+python3 setup.py sdist bdist_wheel
 ```
 
  - upload TestPyPI for debugging
